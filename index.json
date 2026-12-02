@@ -75647,6 +75647,39 @@
   ],
   "runs": [
     {
+      "id": 74,
+      "started_at": "2026-12-02 07:46:26",
+      "finished_at": "2026-12-02 07:46:26",
+      "counts": {
+        "blocked_date": 15,
+        "blocked_evidence": 3,
+        "blocked_fetch": 12,
+        "blocked_index_page": 2,
+        "blocked_nonarticle_path": 34,
+        "blocked_nontech": 5,
+        "blocked_unapproved_publisher": 27,
+        "blocked_unsupported_document": 5,
+        "research service_queries": 19,
+        "mode": "industry_monthly",
+        "model_attempts": 1,
+        "model_rejected": 1,
+        "month_end": "2026-11-30",
+        "month_start": "2026-11-01",
+        "search_rows": 146,
+        "patent search service_queries": 19
+      },
+      "errors": [],
+      "token_usage": {
+        "research service_scoring": {
+          "completion_tokens": 253,
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 2100,
+          "prompt_tokens": 2100,
+          "total_tokens": 2353
+        }
+      }
+    },
+    {
       "id": 73,
       "started_at": "2026-12-01 00:55:28",
       "finished_at": "2026-12-01 00:55:28",
@@ -76013,75 +76046,6 @@
           "prompt_cache_miss_tokens": 1227,
           "prompt_tokens": 31179,
           "total_tokens": 37539
-        }
-      }
-    },
-    {
-      "id": 64,
-      "started_at": "2026-11-23 14:24:54",
-      "finished_at": "2026-11-23 14:24:54",
-      "counts": {
-        "briefs_generated": 8,
-        "cached": 589,
-        "candidates": 106,
-        "demoted_unverified_news": 0,
-        "enrichment_failures": 1,
-        "errors": 1,
-        "evidence_article_excerpt": 6,
-        "evidence_article_text": 64,
-        "evidence_unavailable": 34,
-        "fetched": 555,
-        "fetched_by_provider": {
-          "crossref": 400,
-          "web_search": 105,
-          "google_news": 50
-        },
-        "included": 60,
-        "lookback_days": 14,
-        "mode": "collection",
-        "model_failures": 0,
-        "purged_unsuitable_sources": 2,
-        "scored": 104,
-        "unique_fetched": 549
-      },
-      "errors": [
-        "research service: item 05eee9b4149542e105abe325 summary failed (No JSON object found in model response); assessment retained"
-      ],
-      "token_usage": {
-        "research service_digest": {
-          "completion_tokens": 750,
-          "prompt_cache_hit_tokens": 0,
-          "prompt_cache_miss_tokens": 18746,
-          "prompt_tokens": 18746,
-          "total_tokens": 19496
-        },
-        "research service_enrichment": {
-          "completion_tokens": 35389,
-          "prompt_cache_hit_tokens": 7424,
-          "prompt_cache_miss_tokens": 173804,
-          "prompt_tokens": 181228,
-          "total_tokens": 216617
-        },
-        "research service_scoring": {
-          "completion_tokens": 33349,
-          "prompt_cache_hit_tokens": 26496,
-          "prompt_cache_miss_tokens": 254740,
-          "prompt_tokens": 281236,
-          "total_tokens": 314585
-        },
-        "research service_topic_digest": {
-          "completion_tokens": 6314,
-          "prompt_cache_hit_tokens": 0,
-          "prompt_cache_miss_tokens": 31179,
-          "prompt_tokens": 31179,
-          "total_tokens": 37493
-        },
-        "research service_verification": {
-          "completion_tokens": 10180,
-          "prompt_cache_hit_tokens": 111872,
-          "prompt_cache_miss_tokens": 11975,
-          "prompt_tokens": 123847,
-          "total_tokens": 134027
         }
       }
     }
@@ -76533,6 +76497,13 @@
   ],
   "industry_months": [
     {
+      "month_start": "2026-11-01",
+      "month_end": "2026-11-30",
+      "synthesis_md": "No verified technical company developments were selected for this month.",
+      "item_ids": "[]",
+      "generated_at": "2026-12-02 07:46:26"
+    },
+    {
       "month_start": "2026-10-01",
       "month_end": "2026-10-31",
       "synthesis_md": "## Technical developments\n\nAptiv reported a spot-coating process for high-voltage EV busbars that deposits protective nickel and tin only at electrical connection points, replacing multi-bath electrolytic rack coating with sandblasting followed by arc spraying. Across two EV programs scheduled for 2026–2030, Aptiv reports coated surface area falling from roughly 160,000 m² to about 2,400 m² (98% reduction), a 97% reduction in CO2-equivalent emissions over project lifetime, and elimination of process water use; the article notes higher emissions intensity per square meter (16.096 vs 10.476 kg CO2 eq/m²) offset by the smaller coated area. Engineering implication: selective deposition could cut material, chemical, and water consumption in busbar manufacturing, though the figures are company-reported and not independently peer-reviewed. Source: https://www.aptiv.com/en/insights/article/spot-coating-helps-ev-manufacturer-reduce-material-use-in-busbars\n\nRosenberger announced GFC® (Glass Fiber Connector), an in-vehicle fiber-optic connector standard positioned as a complement to coaxial and differential copper links. The announcement states support for over 50 Gbps over up to 40 meters, full IEEE 802.3cz compliance, development for harsh automotive environments per ISO 24581, conformance to ISO 8092 and DIN 70214 mechanical/environmental requirements, and passing Arizona dust and water tests. It supports OM3/OM4 multimode fiber at 850 nm and 980 nm, is protocol-independent (Ethernet and PCIe cited), and is offered as straight cable plug, straight cable coupler, and angled PCB connector; robustness is attributed partly to an Expanded-Beam Principle enlarging the optically effective surface to reduce dust sensitivity and end-face wear. Engineering implication: a standardized optical option may address rising in-vehicle bandwidth needs where copper links become constrained. Source: https://rna.rosenberger.com/news-events/news/gfc-optical-connectivity-in-vehicles\n\n## Evidence gaps\n\nBoth records are single company announcements; no independent verification, qualification test reports, or third-party validation are supplied. Aptiv's environmental and material figures are self-reported and tied to programs scheduled for 2026–2030, so realized performance is unconfirmed. Rosenberger's performance and compliance claims are stated without published test data. No other monitored interconnect companies have publisher-dated technical records in this set, so no activity is inferred for them.",
@@ -76554,5 +76525,5 @@
     "out_of_scope": 1033,
     "stale": 29
   },
-  "built_at": "2026-12-01T03:59:22.244646+00:00"
+  "built_at": "2026-12-02T07:46:54.333789+00:00"
 }
