@@ -71,14 +71,19 @@ function openTrackLibrary(id){
 function showOverview(){
  $('overview-topics').innerHTML=[['','All tracks'],...Object.entries(names)].map(([id,name])=>`<button data-track="${esc(id)}" class="${track===id?'selected':''}" aria-pressed="${track===id}">${esc(name)}</button>`).join('');
  $('overview-topics').querySelectorAll('button').forEach(b=>b.onclick=()=>{track=b.dataset.track;showOverview();});
- const context=$('overview-context');context.hidden=track!=='industry';
+ const context=$('overview-context');context.hidden=!['industry','engineering_ai'].includes(track);
  if(track==='industry'){
   context.innerHTML='Company technical announcements · Updated monthly. <a href="#archive" id="industry-library-link">Browse company updates ↗</a> · <a href="#briefs" id="industry-brief-link">Read monthly brief ↗</a>';
   $('industry-library-link').onclick=()=>openTrackLibrary('industry');
   $('industry-brief-link').onclick=()=>{briefTrack='industry';renderBriefs();};
  }
+ if(track==='engineering_ai'){
+  context.innerHTML='Source-verified industrial AI and DFM · Updated weekly. <a href="#archive" id="engineering-library-link">Browse records ↗</a> · <a href="#briefs" id="engineering-brief-link">Read weekly briefs ↗</a>';
+  $('engineering-library-link').onclick=()=>openTrackLibrary('engineering_ai');
+  $('engineering-brief-link').onclick=()=>openBriefTrack('engineering_ai');
+ }
  const rows=ranked(reviewed.filter(r=>!track||r.topics.includes(track))).slice(0,4);
- $('featured').innerHTML=rows.length?rows.map(card).join(''):empty('Your next signal is on its way.',pending.length?`${pending.length} relevant records have been captured and are awaiting review. Approved results will appear here after scoring.`:'The first collection is ready to run. Once sources are connected, reviewed developments will appear here.','<a href="#archive" id="pending-link">Browse pending records ↗</a>');
+ $('featured').innerHTML=rows.length?rows.map(r=>card(r)).join(''):empty('Your next signal is on its way.',pending.length?`${pending.length} relevant records have been captured and are awaiting review. Approved results will appear here after scoring.`:'The first collection is ready to run. Once sources are connected, reviewed developments will appear here.','<a href="#archive" id="pending-link">Browse pending records ↗</a>');
  const link=$('pending-link'); if(link)link.onclick=()=>{$('status').value='candidate';renderLibrary();};
 }
 function renderLibrary(reset=true){
@@ -89,7 +94,8 @@ function renderLibrary(reset=true){
  const terms=$('search').value.toLowerCase().trim().split(/\s+/).filter(Boolean);
  filtered=data.records.filter(r=>{
  const hay=[r.title,r.abstract,r.summary,r.engineering_ai?.summary,r.body_text,...(r.claims||[]),r.publication_number,...r.assignees,...r.authors,...r.topics.map(t=>names[t])].join(' ').toLowerCase();
- return terms.every(t=>hay.includes(t)) && (!$('topic').value||r.topics.includes($('topic').value)) && (!engineeringLabel||r.engineering_ai?.tags.includes(engineeringLabel)) && (!$('type').value||r.document_type===$('type').value) && (!$('status').value||r.status===$('status').value) && (!$('from').value||(r.published_date&&r.published_date>=$('from').value));
+ const date=engineeringOnly?r.engineering_ai?.release_date:r.published_date;
+ return terms.every(t=>hay.includes(t)) && (!engineeringOnly||r.engineering_ai) && (!$('topic').value||r.topics.includes($('topic').value)) && (!engineeringLabel||r.engineering_ai?.tags.includes(engineeringLabel)) && (!$('type').value||r.document_type===$('type').value) && (!$('status').value||r.status===$('status').value) && (!$('from').value||(date&&date>=$('from').value));
  });
  const sort=$('sort').value;
  const newest=(a,b)=>(engineeringOnly?b.engineering_ai.release_date:recordDate(b)).localeCompare(engineeringOnly?a.engineering_ai.release_date:recordDate(a));
