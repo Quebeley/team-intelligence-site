@@ -18,6 +18,7 @@ const pending = data.records.filter(r=>r.status==='candidate');
 const historicalPatent = r => r.document_type==='patent' && r.published_date && (Date.parse(data.built_at)-Date.parse(r.published_date))>60*86400000;
 let track='', briefTrack='', filtered=[], pageSize=30;
 const engineeringLabels=data.topics.find(t=>t.id==='engineering_ai')?.labels||{};
+const engineeringLabelName=id=>id==='context'?'Pilot context · CAD':engineeringLabels[id]||id;
 const requestedTrack=new URLSearchParams(location.search).get('track');
 if(requestedTrack && Object.hasOwn(names,requestedTrack)) briefTrack=requestedTrack;
 
@@ -28,7 +29,7 @@ function card(r,compareEnabled=false){
  const inEngineering=engineering&&(compareEnabled?$('topic').value==='engineering_ai':track==='engineering_ai');
  if(inEngineering) return `<article class="card">${picker}<div class="card-top"><span class="type-label">${esc(r.document_type)} · ${engineering.editorial?'Pilot review':'Source checked'}</span>${engineering.editorial?'':`<span class="score" title="Engineering AI priority">${Math.round(engineering.priority)}<small> / 100</small></span>`}</div>
   <h3>${anchor(engineering.source_url,engineering.title)}</h3><div class="meta">Published ${esc(engineering.release_date)}</div>
-  <p>${esc(engineering.summary)}</p><div class="tags">${engineering.tags.map(t=>`<span class="tag">${esc(engineeringLabels[t]||t)}</span>`).join('')}<span class="tag">${esc(engineering.stage.replaceAll('_',' '))}</span></div>
+  <p>${esc(engineering.summary)}</p><div class="tags">${engineering.tags.map(t=>`<span class="tag">${esc(engineeringLabelName(t))}</span>`).join('')}<span class="tag">${esc(engineering.stage.replaceAll('_',' '))}</span></div>
   <p class="meta"><b>Evidence limit</b> · ${esc(engineering.limitation)}</p></article>`;
  const sourceText=r.summary||r.abstract||'No source abstract available.';
  const preview=sourceText.length>420?sourceText.slice(0,420)+'…':sourceText;
@@ -43,7 +44,7 @@ function card(r,compareEnabled=false){
  <p>${esc(preview)}</p>
  ${list(r.summary_details?.technical_points).length?`<ul class="technical-points">${list(r.summary_details?.technical_points).map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:''}
  ${r.why_it_matters?`<div class="why"><b>ENGINEERING IMPLICATION</b>${esc(r.why_it_matters)}</div>`:''}
- <div class="tags">${r.topics.map(t=>`<span class="tag">${esc(names[t]||t)}</span>`).join('')}${engineering?engineering.tags.map(t=>`<span class="tag">${esc(engineeringLabels[t]||t)}</span>`).join('')+`<span class="tag">${esc(engineering.stage.replaceAll('_',' '))}</span>`:''}</div>
+ <div class="tags">${r.topics.map(t=>`<span class="tag">${esc(names[t]||t)}</span>`).join('')}${engineering?engineering.tags.map(t=>`<span class="tag">${esc(engineeringLabelName(t))}</span>`).join('')+`<span class="tag">${esc(engineering.stage.replaceAll('_',' '))}</span>`:''}</div>
  ${engineering?`<p class="meta"><b>Evidence limit</b> · ${esc(engineering.limitation)}</p>`:''}
  <details><summary>Evidence & assessment</summary><p>${esc(r.score_reason||'Captured from source; awaiting model assessment.')}</p>
  ${r.summary && sourceText.length>420?`<p><b>Detailed summary</b><br>${esc(r.summary)}</p>`:''}

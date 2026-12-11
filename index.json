@@ -11129,7 +11129,7 @@
       "previous_assessment": null,
       "engineering_ai": {
         "tags": [
-          "dfm"
+          "context"
         ],
         "stage": "announced_project",
         "summary": "PTC showed Creo assistance using requirements and model data, including suggestions for sketch constraints, and described Onshape agents for building and testing features.",
@@ -13201,7 +13201,7 @@
       "previous_assessment": null,
       "engineering_ai": {
         "tags": [
-          "dfm"
+          "context"
         ],
         "stage": "technical_demo",
         "summary": "The November Fusion update expands AutoTimeline's reconstruction of editable features from imported geometry. This can help prepare supplier geometry for downstream manufacturing workflows.",
@@ -86908,9 +86908,9 @@
       "week_start": "2026-11-30",
       "topic_id": "engineering_ai",
       "week_end": "2026-12-06",
-      "synthesis_md": "## This week in brief\n\nThe strongest Engineering AI signals in these records are demos and announced projects rather than production results. PTC presented model-aware Creo assistance, using requirements and model data to suggest sketch constraints, and described Onshape agents for building and testing features (https://www.ptc.com/en/news/2026/ptc-advances-the-future-of-ai-driven-product-design-at-ptc-next); this is company-reported and adjacent CAD automation, with availability varying by feature and no demonstrated DFM checks or measured manufacturing gains. Autodesk's November Fusion update expands AutoTimeline reconstruction of editable features from imported geometry as a technical preview (https://www.autodesk.com/products/fusion-360/blog/november-2026-product-update-whats-new/), which can prepare supplier geometry for downstream workflows but does not itself validate manufacturability or report a factory result. Neither record provides data benchmarks or production evidence.\n\n## DFM\n\n- [PTC presents model-aware Creo assistance and Onshape engineering agents](https://www.ptc.com/en/news/2026/ptc-advances-the-future-of-ai-driven-product-design-at-ptc-next) — Announced project. PTC showed Creo assistance using requirements and model data, including suggestions for sketch constraints, and described Onshape agents for building and testing features. **Evidence limit:** This is adjacent CAD engineering automation. Availability varies by feature and the source does not demonstrate DFM checks or measured manufacturing gains.\n\n- [Autodesk Fusion expands AI-assisted reconstruction of imported CAD features](https://www.autodesk.com/products/fusion-360/blog/november-2026-product-update-whats-new/) — Technical demo. The November Fusion update expands AutoTimeline's reconstruction of editable features from imported geometry. This can help prepare supplier geometry for downstream manufacturing workflows. **Evidence limit:** AutoTimeline is a technical preview. Feature reconstruction does not itself validate manufacturability or report a factory result.\n\n## Industrial Deployment\n\nNo qualifying records in this section for the week.\n\n## TE Peers & Customers\n\nNo qualifying records in this section for the week.\n\n## Selected Papers\n\nNo qualifying records in this section for the week.",
+      "synthesis_md": "## This week in brief\n\nThe strongest Engineering AI signals in these records are demos and announced projects rather than production results. PTC presented model-aware Creo assistance, using requirements and model data to suggest sketch constraints, and described Onshape agents for building and testing features (https://www.ptc.com/en/news/2026/ptc-advances-the-future-of-ai-driven-product-design-at-ptc-next); this is company-reported and adjacent CAD automation, with availability varying by feature and no demonstrated DFM checks or measured manufacturing gains. Autodesk's November Fusion update expands AutoTimeline reconstruction of editable features from imported geometry as a technical preview (https://www.autodesk.com/products/fusion-360/blog/november-2026-product-update-whats-new/), which can prepare supplier geometry for downstream workflows but does not itself validate manufacturability or report a factory result. Neither record provides data benchmarks or production evidence.\n\n## DFM\n\nNo qualifying records in this section for the week.\n\n## Industrial Deployment\n\nNo qualifying records in this section for the week.\n\n## TE Peers & Customers\n\nNo qualifying records in this section for the week.\n\n## Selected Papers\n\nNo qualifying records in this section for the week.\n\n## Pilot context · CAD developments without DFM validation\n\n- [PTC presents model-aware Creo assistance and Onshape engineering agents](https://www.ptc.com/en/news/2026/ptc-advances-the-future-of-ai-driven-product-design-at-ptc-next) — Announced project. PTC showed Creo assistance using requirements and model data, including suggestions for sketch constraints, and described Onshape agents for building and testing features. **Evidence limit:** This is adjacent CAD engineering automation. Availability varies by feature and the source does not demonstrate DFM checks or measured manufacturing gains.\n\n- [Autodesk Fusion expands AI-assisted reconstruction of imported CAD features](https://www.autodesk.com/products/fusion-360/blog/november-2026-product-update-whats-new/) — Technical demo. The November Fusion update expands AutoTimeline's reconstruction of editable features from imported geometry. This can help prepare supplier geometry for downstream manufacturing workflows. **Evidence limit:** AutoTimeline is a technical preview. Feature reconstruction does not itself validate manufacturability or report a factory result.",
       "item_ids": "[\"a873ab0b59860ca5d1ec6424\", \"81ab705e74fcad62a33a3fce\"]",
-      "generated_at": "2026-12-11 14:30:58"
+      "generated_at": "2026-12-11 14:33:53"
     },
     {
       "week_start": "2026-11-30",
@@ -86974,7 +86974,7 @@
       "week_end": "2026-11-29",
       "synthesis_md": "## DFM\n\nNo qualifying records in this section for the week.\n\n## Industrial Deployment\n\n- [Siemens expands Eigen Engineering Agent to SIMATIC PCS 7](https://press.siemens.com/global/cs/node/7506) — Product release. Eigen expands into process automation engineering in SIMATIC PCS 7, where engineers can use approved templates to configure and validate automation projects. **Evidence limit:** Reported time savings are stated as potential for selected tasks, with no site-level comparison in this announcement.\n\n## TE Peers & Customers\n\nNo qualifying records in this section for the week.\n\n## Selected Papers\n\nNo qualifying records in this section for the week.",
       "item_ids": "[\"dc35799eb7d63ebd54c658a9\"]",
-      "generated_at": "2026-12-11 14:22:07"
+      "generated_at": "2026-12-11 14:33:53"
     },
     {
       "week_start": "2026-11-23",
@@ -87038,7 +87038,7 @@
       "week_end": "2026-11-22",
       "synthesis_md": "## DFM\n\n- [Siemens and AGIBOT demonstrate AI-assisted gripper design for additive manufacturing](https://press.siemens.com/global/my/node/7499) — Technical demo. Siemens and AGIBOT demonstrated an agent that selects a gripper, adapts CAD geometry, checks it in simulation and prepares the design for additive manufacturing. **Evidence limit:** The source describes a technical demonstration and a planned adaptive production cell; it does not report volume production or field reliability.\n\n## Industrial Deployment\n\nNo qualifying records in this section for the week.\n\n## TE Peers & Customers\n\nNo qualifying records in this section for the week.\n\n## Selected Papers\n\n- [AI-Driven Test Efficiency at Scale: Implementation Case Studies on Nanoscale Automotive SoCs](https://ieeexplore.ieee.org/abstract/document/11779499) — Production. The authors report high-volume automotive chip test deployments, including autoencoder outlier screening and a feedback loop from flagged results to confirmed failure analysis. **Evidence limit:** Sub-1 DPPM is a production target described by the authors. It is not an independently verified before-and-after escape-rate improvement.\n\n- [MillBill: A Machining Agent with Geometric Feedback](https://arxiv.org/abs/2611.22565) — Preprint. MillBill separates AI machining decisions from toolpath execution and checks cutter reach and final geometric tolerances in simulation. The authors report comparative results on evaluated machining tasks and provide code. **Evidence limit:** This is a preprint and the reported validation is simulated machining rather than physical cutting.",
       "item_ids": "[\"ff66285c7bacc79828e77ff4\", \"e107cecdf7a87271cac87ae8\", \"be1cc48562e347f6535f94e8\"]",
-      "generated_at": "2026-12-11 14:22:07"
+      "generated_at": "2026-12-11 14:33:53"
     },
     {
       "week_start": "2026-11-16",
@@ -87102,7 +87102,7 @@
       "week_end": "2026-11-15",
       "synthesis_md": "## DFM\n\nNo qualifying records in this section for the week.\n\n## Industrial Deployment\n\nNo qualifying records in this section for the week.\n\n## TE Peers & Customers\n\nNo qualifying records in this section for the week.\n\n## Selected Papers\n\n- [A Systematic Review on Generative Design for Manufacturability](https://asme.onlinelibrary.wiley.com/doi/10.1002/jomd.70006) — Review. The authors screened 1,547 records and retained 36 studies on how manufacturing requirements enter generative design. Additive manufacturing dominated, with relatively little coverage of molding, stamping, casting and forging. **Evidence limit:** The review maps research coverage; publication counts do not demonstrate production readiness.\n\n- [Physics-Informed Neural Network Ensemble for Energy Forecasting and Anomaly Detection: An Industrial Case Study](https://ieeexplore.ieee.org/abstract/document/11793561) — Benchmark. A physics-informed ensemble was evaluated on 1,173 chronological records from a float-glass furnace. The authors report 3.58% forecast MAPE and 94.6% precision with 68.6% recall for anomaly detection. **Evidence limit:** The results are a study on industrial records; they do not establish online plant deployment or generalization to another site.",
       "item_ids": "[\"c7632bdaf7200777582ca876\", \"7f3594ccdc40f9620d68a513\"]",
-      "generated_at": "2026-12-11 14:22:05"
+      "generated_at": "2026-12-11 14:33:53"
     },
     {
       "week_start": "2026-11-09",
@@ -87166,7 +87166,7 @@
       "week_end": "2026-11-08",
       "synthesis_md": "## DFM\n\n- [Plyable and NCC target composite manufacturing with CAD-driven DFM checks](https://www.plyable.com/news/plyable-joins-ncc/) — Announced project. Plyable's Tangible Auto-Quote derives editable estimates from CAD and drawings while running manufacturability checks. Its NCC collaboration starts with composites; automated mold CAD generation was announced as a future release. **Evidence limit:** The platform uses both deterministic and AI-driven methods; the announcement does not isolate the contribution of AI or report a measured production result.\n\n## Industrial Deployment\n\nNo qualifying records in this section for the week.\n\n## TE Peers & Customers\n\n- [Aptiv deploys industrial robots from TARS and Shanghai Electric on production lines](https://ir.aptiv.com/news/news-details/2026/Aptiv-Accelerates-Robotics-Expansion-With-Industry-Partners-2026-d-6_DOGBsW/default.aspx) — Production. Aptiv describes a phased rollout of industrial robots on its own production lines. TARS later confirmed that its first batch had entered real line operations and outlined flexible assembly and inspection use cases. **Evidence limit:** The 100-unit TARS figure was a deployment target; current fleet size, takt time and yield impact were not disclosed in the primary announcements.\n\n## Selected Papers\n\n- [A Pruning-Aware Guided Design Framework for Ultra-Lightweight and High-Precision PCB Defect Detection on Edge Devices](https://ieeexplore.ieee.org/abstract/document/11770251) — Benchmark. The authors jointly design a lightweight detector and pruning strategy for small PCB defects on edge hardware. The published abstract describes validation on a public PCB defect dataset. **Evidence limit:** Public PCB benchmarks do not establish detection or escape rates on production connector parts.",
       "item_ids": "[\"0e1575e0163c2023d0744bf4\", \"2704ad614aa74840e64084ac\", \"2dd19e03e17533ef3c101623\"]",
-      "generated_at": "2026-12-11 14:22:04"
+      "generated_at": "2026-12-11 14:33:53"
     },
     {
       "week_start": "2026-11-02",
@@ -87230,7 +87230,7 @@
       "week_end": "2026-11-01",
       "synthesis_md": "## DFM\n\nNo qualifying records in this section for the week.\n\n## Industrial Deployment\n\n- [Honeywell and Dangote launch Forge Plant Cognition project](https://www.honeywell.com/us/en/news/press-releases/2026/10/honeywell-technologies-launches-forge-plant-cognition-with-dangote-built-with-ndivia-ai-dell-technologies) — Announced project. Honeywell named Dangote's Lekki refinery as the first site for Forge Plant Cognition. The project combines operating data and physics-based calculations to identify throughput constraints and recommend actions. **Evidence limit:** Honeywell's estimated benefit at full throughput is a projection. The announcement does not report a measured production outcome.\n\n## TE Peers & Customers\n\n- [Foxconn reports factory AI results in injection molding and SMT](https://ningxia.foxconn.com/en-us/press-center/press-releases/latest-news/2129) — Production. Foxconn reports 50% less engineering workload for injection-molding changeovers and a correction rate above 90% for more than 20 major defect causes addressed on its surface-mount lines. **Evidence limit:** Group-reported figures lack detailed line-level baselines and do not establish outcomes on FIT connector lines.\n\n## Selected Papers\n\nNo qualifying records in this section for the week.",
       "item_ids": "[\"4846bfa318d919bdbbb94f4b\", \"a9082768f683e82923c8f0d4\"]",
-      "generated_at": "2026-12-11 14:22:03"
+      "generated_at": "2026-12-11 14:33:53"
     },
     {
       "week_start": "2026-10-26",
@@ -87407,5 +87407,5 @@
     "out_of_scope": 1141,
     "stale": 23
   },
-  "built_at": "2026-12-11T14:31:59.188809+00:00"
+  "built_at": "2026-12-11T14:35:48.714903+00:00"
 }
