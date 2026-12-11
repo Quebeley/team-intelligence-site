@@ -86416,6 +86416,41 @@
   ],
   "runs": [
     {
+      "id": 85,
+      "started_at": "2026-12-11 14:30:58",
+      "finished_at": "2026-12-11 14:30:58",
+      "counts": {
+        "briefs_generated": 1,
+        "candidates": 42,
+        "errors": 0,
+        "included": 0,
+        "mode": "engineering_ai",
+        "review_completed": 6,
+        "search_queries_completed": 17,
+        "selected": 2,
+        "source_verified": 6,
+        "week_end": "2026-12-06",
+        "week_start": "2026-11-30"
+      },
+      "errors": [],
+      "token_usage": {
+        "engineering_ai_screening": {
+          "completion_tokens": 1438,
+          "prompt_cache_hit_tokens": 1280,
+          "prompt_cache_miss_tokens": 26885,
+          "prompt_tokens": 28165,
+          "total_tokens": 29603
+        },
+        "engineering_ai_weekly": {
+          "completion_tokens": 417,
+          "prompt_cache_hit_tokens": 128,
+          "prompt_cache_miss_tokens": 548,
+          "prompt_tokens": 676,
+          "total_tokens": 1093
+        }
+      }
+    },
+    {
       "id": 84,
       "started_at": "2026-12-11 05:12:41",
       "finished_at": "2026-12-11 05:12:41",
@@ -86784,44 +86819,6 @@
           "total_tokens": 21367
         }
       }
-    },
-    {
-      "id": 75,
-      "started_at": "2026-12-02 10:01:24",
-      "finished_at": "2026-12-02 10:01:24",
-      "counts": {
-        "briefs_generated": 8,
-        "cached": 767,
-        "candidates": 0,
-        "demoted_unverified_news": 0,
-        "errors": 0,
-        "fetched": 0,
-        "fetched_by_provider": {},
-        "included": 0,
-        "lookback_days": 14,
-        "mode": "score_pending",
-        "model_failures": 0,
-        "purged_unsuitable_sources": 0,
-        "scored": 0,
-        "unique_fetched": 0
-      },
-      "errors": [],
-      "token_usage": {
-        "research service_digest": {
-          "completion_tokens": 777,
-          "prompt_cache_hit_tokens": 8448,
-          "prompt_cache_miss_tokens": 140,
-          "prompt_tokens": 8588,
-          "total_tokens": 9365
-        },
-        "research service_topic_digest": {
-          "completion_tokens": 4559,
-          "prompt_cache_hit_tokens": 15616,
-          "prompt_cache_miss_tokens": 1142,
-          "prompt_tokens": 16758,
-          "total_tokens": 21317
-        }
-      }
     }
   ],
   "weeks": [
@@ -86911,9 +86908,9 @@
       "week_start": "2026-11-30",
       "topic_id": "engineering_ai",
       "week_end": "2026-12-06",
-      "synthesis_md": "## DFM\n\n- [PTC presents model-aware Creo assistance and Onshape engineering agents](https://www.ptc.com/en/news/2026/ptc-advances-the-future-of-ai-driven-product-design-at-ptc-next) — Announced project. PTC showed Creo assistance using requirements and model data, including suggestions for sketch constraints, and described Onshape agents for building and testing features. **Evidence limit:** This is adjacent CAD engineering automation. Availability varies by feature and the source does not demonstrate DFM checks or measured manufacturing gains.\n\n- [Autodesk Fusion expands AI-assisted reconstruction of imported CAD features](https://www.autodesk.com/products/fusion-360/blog/november-2026-product-update-whats-new/) — Technical demo. The November Fusion update expands AutoTimeline's reconstruction of editable features from imported geometry. This can help prepare supplier geometry for downstream manufacturing workflows. **Evidence limit:** AutoTimeline is a technical preview. Feature reconstruction does not itself validate manufacturability or report a factory result.\n\n## Industrial Deployment\n\nNo qualifying records in this section for the week.\n\n## TE Peers & Customers\n\nNo qualifying records in this section for the week.\n\n## Selected Papers\n\nNo qualifying records in this section for the week.",
+      "synthesis_md": "## This week in brief\n\nThe strongest Engineering AI signals in these records are demos and announced projects rather than production results. PTC presented model-aware Creo assistance, using requirements and model data to suggest sketch constraints, and described Onshape agents for building and testing features (https://www.ptc.com/en/news/2026/ptc-advances-the-future-of-ai-driven-product-design-at-ptc-next); this is company-reported and adjacent CAD automation, with availability varying by feature and no demonstrated DFM checks or measured manufacturing gains. Autodesk's November Fusion update expands AutoTimeline reconstruction of editable features from imported geometry as a technical preview (https://www.autodesk.com/products/fusion-360/blog/november-2026-product-update-whats-new/), which can prepare supplier geometry for downstream workflows but does not itself validate manufacturability or report a factory result. Neither record provides data benchmarks or production evidence.\n\n## DFM\n\n- [PTC presents model-aware Creo assistance and Onshape engineering agents](https://www.ptc.com/en/news/2026/ptc-advances-the-future-of-ai-driven-product-design-at-ptc-next) — Announced project. PTC showed Creo assistance using requirements and model data, including suggestions for sketch constraints, and described Onshape agents for building and testing features. **Evidence limit:** This is adjacent CAD engineering automation. Availability varies by feature and the source does not demonstrate DFM checks or measured manufacturing gains.\n\n- [Autodesk Fusion expands AI-assisted reconstruction of imported CAD features](https://www.autodesk.com/products/fusion-360/blog/november-2026-product-update-whats-new/) — Technical demo. The November Fusion update expands AutoTimeline's reconstruction of editable features from imported geometry. This can help prepare supplier geometry for downstream manufacturing workflows. **Evidence limit:** AutoTimeline is a technical preview. Feature reconstruction does not itself validate manufacturability or report a factory result.\n\n## Industrial Deployment\n\nNo qualifying records in this section for the week.\n\n## TE Peers & Customers\n\nNo qualifying records in this section for the week.\n\n## Selected Papers\n\nNo qualifying records in this section for the week.",
       "item_ids": "[\"a873ab0b59860ca5d1ec6424\", \"81ab705e74fcad62a33a3fce\"]",
-      "generated_at": "2026-12-11 14:22:08"
+      "generated_at": "2026-12-11 14:30:58"
     },
     {
       "week_start": "2026-11-30",
@@ -87410,5 +87407,5 @@
     "out_of_scope": 1141,
     "stale": 23
   },
-  "built_at": "2026-12-11T14:28:31.177698+00:00"
+  "built_at": "2026-12-11T14:31:27.506490+00:00"
 }
