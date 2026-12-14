@@ -121504,6 +121504,34 @@
   ],
   "runs": [
     {
+      "id": 90,
+      "started_at": "2026-12-14 14:39:40",
+      "finished_at": "2026-12-14 14:39:40",
+      "counts": {
+        "briefs_generated": 1,
+        "candidates": 39,
+        "errors": 0,
+        "included": 0,
+        "mode": "engineering_ai",
+        "review_completed": 7,
+        "search_queries_completed": 17,
+        "selected": 0,
+        "source_verified": 7,
+        "week_end": "2026-12-13",
+        "week_start": "2026-12-07"
+      },
+      "errors": [],
+      "token_usage": {
+        "engineering_ai_screening": {
+          "completion_tokens": 1574,
+          "prompt_cache_hit_tokens": 1536,
+          "prompt_cache_miss_tokens": 19964,
+          "prompt_tokens": 21500,
+          "total_tokens": 23074
+        }
+      }
+    },
+    {
       "id": 89,
       "started_at": "2026-12-14 14:37:10",
       "finished_at": "2026-12-14 14:37:10",
@@ -121872,72 +121900,6 @@
           "total_tokens": 35323
         }
       }
-    },
-    {
-      "id": 80,
-      "started_at": "2026-12-07 14:19:53",
-      "finished_at": "2026-12-07 14:19:53",
-      "counts": {
-        "briefs_generated": 8,
-        "cached": 738,
-        "candidates": 137,
-        "demoted_unverified_news": 0,
-        "errors": 0,
-        "evidence_article_excerpt": 6,
-        "evidence_article_text": 70,
-        "evidence_unavailable": 57,
-        "fetched": 539,
-        "fetched_by_provider": {
-          "crossref": 400,
-          "web_search": 100,
-          "google_news": 39
-        },
-        "included": 60,
-        "lookback_days": 14,
-        "mode": "collection",
-        "model_failures": 0,
-        "purged_unsuitable_sources": 4,
-        "scored": 133,
-        "unique_fetched": 535
-      },
-      "errors": [],
-      "token_usage": {
-        "research service_digest": {
-          "completion_tokens": 969,
-          "prompt_cache_hit_tokens": 0,
-          "prompt_cache_miss_tokens": 15318,
-          "prompt_tokens": 15318,
-          "total_tokens": 16287
-        },
-        "research service_enrichment": {
-          "completion_tokens": 33330,
-          "prompt_cache_hit_tokens": 7680,
-          "prompt_cache_miss_tokens": 206281,
-          "prompt_tokens": 213961,
-          "total_tokens": 247291
-        },
-        "research service_scoring": {
-          "completion_tokens": 39404,
-          "prompt_cache_hit_tokens": 35840,
-          "prompt_cache_miss_tokens": 366628,
-          "prompt_tokens": 402468,
-          "total_tokens": 441872
-        },
-        "research service_topic_digest": {
-          "completion_tokens": 4450,
-          "prompt_cache_hit_tokens": 0,
-          "prompt_cache_miss_tokens": 22926,
-          "prompt_tokens": 22926,
-          "total_tokens": 27376
-        },
-        "research service_verification": {
-          "completion_tokens": 7291,
-          "prompt_cache_hit_tokens": 85632,
-          "prompt_cache_miss_tokens": 8727,
-          "prompt_tokens": 94359,
-          "total_tokens": 101650
-        }
-      }
     }
   ],
   "weeks": [
@@ -122029,6 +121991,14 @@
       "synthesis_md": "## Key developments\n\n- **News:** Nvidia reportedly moved co-packaged optics (CPO) from testing into commercial data center deployment, with Lambda installing the architecture alongside more than 10,000 Blackwell Ultra GPUs in Quebec. The report cites a 10% network latency reduction and a 15°C operating-temperature reduction, with a median switch temperature of 36°C versus 51°C for older pluggable modules; each switch reportedly offers 144 ports at 800Gb/s and 18 field-swappable external light sources [Nvidia Deploys Co Packaged Optics with Lambda Across 10,000 Blackwell Ultra GPUs - Technetbook](https://news.google.com/rss/articles/CBMihwFBVV95cUxNdlUzaF9zdHczSUxwUm5JNEphZjd1eFJvUnRsUUZNU0t4NVpGT3FpREpoM3FrQ3JqUnBYd0JFQ2oyT1dVWGpjTVFlY3lGQkRKcmF5dVc5NkZySl9UN00zRDlwclF0d2x5TmJUSWdVenRmTmRxX0U3eV9NcUZzS0JDSFpKUUlyNms?oc=5).\n- **News:** Qingfeng Semiconductor broke ground on an optoelectronic heterogeneous packaging project in Wuxi, with a reported CNY 5 billion (about USD 690 million) investment split between a 12-inch 3D optoelectronic fusion line for NPO, CPO and OIO, and a panel-level CoPoS and glass substrate line; first-phase process readiness is targeted for Q2 2028 [Qingfeng Semiconductor Breaks Ground on $690M Optoelectronic Heterogeneous Packaging Line in Wuxi for CPO, OIO and Glass Substrates, Targeting Q2 2028 Launch-eefocus](https://global.eefocus.com/article/qingfeng-semiconductor-breaks-ground-on-690m-optoelectronic-heterogeneous-packaging-line-in-wuxi-for-cpo-oio-and-glass-substrates-targeting-q2-2028-launch.html).\n- **News:** A Yole Group conference announcement says CPO is moving from lab prototype toward production validation, with yield, process, reliability and standards challenges still to be addressed [CPO CO-PACKAGED OPTICS TECHNOLOGY & MASS PRODUCTION CONFERENCE - Yole Group](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaFpERUxvQTdic1dLMWkxU2pMVWZkbUV2MU0wUFVpNjhCcUJOcnJRdlBHNDlVM1VVU3lhenQzTEV5QTh1SEJUM24wa2dSX3FFaFNwemlORWFCQjd6LURQUGwza2pzQVlickpESzV5MVY0cVJLS21xenBBN0xuRjZjQTVtbWhlOElWczJlb1hyaEdhNDV5RTlrR2pUWEs0dkQ0Ry1neWRKYWo0Q2E2QXNQZ252MERfeU5f?oc=5).\n- **News (market forecast):** A vendor-published report forecasts the AI accelerator-to-accelerator optical interconnect market growing from USD 8.40 billion in 2026 to USD 38.6 billion in 2032 at a 28.9% CAGR, with CPO and optical I/O chiplets as the fastest-growing category [AI Accelerator-to-Accelerator Optical Interconnect Technologies Market: Forecast 2032 - Home/ICT/Artificial Intelligence/AI Accelerator-to-Accelerator Optical Interconnect Technologies Market](https://www.knowledge-sourcing.com/report/ai-accelerator-to-accelerator-optical-interconnect-technologies-market).\n\n## Evidence gaps\n\nAll supplied records are news items, trade-press reports, a conference announcement, or a vendor market forecast; no peer-reviewed papers or patents are included. The Nvidia/Lambda performance figures are company and publisher statements rather than independently measured results, and the Qingfeng investment and 2028 target are reported plans, not demonstrated production. The market figures are vendor estimates. No trend can be established from this limited, non-peer-reviewed evidence base.\n",
       "item_ids": "[\"d0e455ca53340bf625140184\", \"3ed79165ffca9122467e6f08\", \"b2aaf35daad1246b84f1b2d2\", \"79504fef20f95eecad5cc0d7\"]",
       "generated_at": "2026-12-14 14:36:55"
+    },
+    {
+      "week_start": "2026-12-07",
+      "topic_id": "engineering_ai",
+      "week_end": "2026-12-13",
+      "synthesis_md": "## DFM\n\nNo qualifying records in this section for the week.\n\n## Industrial Deployment\n\nNo qualifying records in this section for the week.\n\n## TE Peers & Customers\n\nNo qualifying records in this section for the week.\n\n## Selected Papers\n\nNo qualifying records in this section for the week.",
+      "item_ids": "[]",
+      "generated_at": "2026-12-14 14:39:40"
     },
     {
       "week_start": "2026-12-07",
@@ -122590,5 +122560,5 @@
     "out_of_scope": 1948,
     "stale": 24
   },
-  "built_at": "2026-12-14T14:37:46.403618+00:00"
+  "built_at": "2026-12-14T14:40:12.462550+00:00"
 }
