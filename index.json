@@ -86416,6 +86416,44 @@
   ],
   "runs": [
     {
+      "id": 88,
+      "started_at": "2026-12-14 03:09:09",
+      "finished_at": "2026-12-14 03:09:09",
+      "counts": {
+        "briefs_generated": 8,
+        "cached": 871,
+        "candidates": 0,
+        "demoted_unverified_news": 0,
+        "errors": 0,
+        "fetched": 0,
+        "fetched_by_provider": {},
+        "included": 0,
+        "lookback_days": 14,
+        "mode": "score_pending",
+        "model_failures": 0,
+        "purged_unsuitable_sources": 0,
+        "scored": 0,
+        "unique_fetched": 0
+      },
+      "errors": [],
+      "token_usage": {
+        "research service_digest": {
+          "completion_tokens": 794,
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 2610,
+          "prompt_tokens": 2610,
+          "total_tokens": 3404
+        },
+        "research service_topic_digest": {
+          "completion_tokens": 2973,
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 4560,
+          "prompt_tokens": 4560,
+          "total_tokens": 7533
+        }
+      }
+    },
+    {
       "id": 87,
       "started_at": "2026-12-13 03:51:25",
       "finished_at": "2026-12-13 03:51:25",
@@ -86781,47 +86819,16 @@
           "total_tokens": 21241
         }
       }
-    },
-    {
-      "id": 78,
-      "started_at": "2026-12-05 19:49:46",
-      "finished_at": "2026-12-05 19:49:46",
-      "counts": {
-        "briefs_generated": 8,
-        "cached": 767,
-        "candidates": 0,
-        "demoted_unverified_news": 0,
-        "errors": 0,
-        "fetched": 0,
-        "fetched_by_provider": {},
-        "included": 0,
-        "lookback_days": 14,
-        "mode": "score_pending",
-        "model_failures": 0,
-        "purged_unsuitable_sources": 0,
-        "scored": 0,
-        "unique_fetched": 0
-      },
-      "errors": [],
-      "token_usage": {
-        "research service_digest": {
-          "completion_tokens": 834,
-          "prompt_cache_hit_tokens": 8448,
-          "prompt_cache_miss_tokens": 140,
-          "prompt_tokens": 8588,
-          "total_tokens": 9422
-        },
-        "research service_topic_digest": {
-          "completion_tokens": 4601,
-          "prompt_cache_hit_tokens": 15616,
-          "prompt_cache_miss_tokens": 1142,
-          "prompt_tokens": 16758,
-          "total_tokens": 21359
-        }
-      }
     }
   ],
   "weeks": [
+    {
+      "week_start": "2026-12-07",
+      "week_end": "2026-12-13",
+      "synthesis_md": "## This week in brief\n\n- **Review links abnormal lubricant film pressure to bearing fatigue and wear.** A review of AISI 52100 ball bearing contacts attributes departures from Hertz/EHL predictions to roughness-induced micro-contacts, inlet starvation, shear-thermal effects and third-body debris, and states that abnormal pressure profiles accelerate failure and crack initiation ([Abnormal Lubricant Film Pressure Distribution in Sliding AISI 52100 Ball Bearings](https://doi.org/10.14445/22315381/ijett-v74i11p123)). It is a synthesis of prior literature, not new measurements.\n- **ML/digital-twin review finds closed-loop DED control rare.** A PRISMA-based review of 130 studies reports that only seven of 115 primary studies demonstrated closed-loop control on physical DED systems, with most digital twins remaining monitoring-oriented digital shadows ([Machine learning, digital twins and their integration in directed energy deposition](https://doi.org/10.1007/s00170-026-19663-5)).\n- **Precious-metal-free IC substrate plating enters mass production.** LG Innotek is reported to have started mass production of a substrate replacing gold and palladium plating, supplied to IDEMIA; ~50% lower carbon emissions and 3x durability are company claims without disclosed testing ([LG Innotek removes precious metals from IC substrate plating](https://www.inelectronics.co.uk/lg-innotek-removes-precious-metals-from-ic-substrate-plating/)).\n- **Co-packaged optics move to commercial deployment.** Nvidia CPO is reported deployed with Lambda across 10,000+ Blackwell Ultra GPUs, with a 10% latency cut and 15 °C lower operating temperatures cited; figures are company/publisher statements ([Nvidia Deploys Co Packaged Optics with Lambda](https://news.google.com/rss/articles/CBMihwFBVV95cUxNdlUzaF9zdHczSUxwUm5JNEphZjd1eFJvUnRsUUZNU0t4NVpGT3FpREpoM3FrQ3JqUnBYd0JFQ2oyT1dVWGpjTVFlY3lGQkRKcmF5dVc5NkZySl9UN00zRDlwclF0d2x5TmJUSWdVenRmTmRxX0U3eV9NcUZzS0JDSFpKUUlyNms?oc=5)).\n- **Connector grease guidance and rivet comparison are vendor explainers.** Dielectric grease is described as protective, not restorative, and unable to raise current ratings or create IP ratings ([Dielectric Grease in Connectors](https://lanxish.net/dielectric-grease-connectors/)); brass semi-tubular rivets are presented with vendor-reported setting-force and shear-strength figures ([Why Choose Brass Semi-Tubular Rivets](https://www.nuotemetal.com/news/why-choose-brass-semi-tubular-rivets-over-solid-or-full-tubular-designs.html)).\n\n## Themes to watch\n\nContact-surface reliability recurs across lubrication, plating and connector items: oxidation, fretting and pressure anomalies are framed as failure drivers. Additive manufacturing and optics items show a common gap between monitoring/pilot claims and verified closed-loop or independent performance data.\n\n## Evidence gaps\n\nNo record provides independent verification of the LG Innotek or Nvidia figures. The lubrication and DED items are reviews, not new experiments. The grease and rivet pieces are vendor explainers with no measured data. No patents appear in the records, so no patent-snippet limitations apply.",
+      "item_ids": "[\"03acc3c0e64b845a3ab61818\", \"ed25215aed2fd97e5ebcc14a\", \"c5e4eccecc0564a51cd4bd5d\", \"f386fc4770d77d9a440c9c91\", \"d0e455ca53340bf625140184\", \"b11b45f0d6e979c590814aa5\"]",
+      "generated_at": "2026-12-14 03:08:54"
+    },
     {
       "week_start": "2026-11-30",
       "week_end": "2026-12-06",
@@ -86880,6 +86887,62 @@
     }
   ],
   "topic_weeks": [
+    {
+      "week_start": "2026-12-07",
+      "topic_id": "additive",
+      "week_end": "2026-12-13",
+      "synthesis_md": "## Key developments\n\n- A PRISMA-based systematic review synthesizes 130 studies on machine learning (ML) and digital twins (DT) in directed energy deposition (DED), with 115 primary studies assessed for functional maturity [Machine learning, digital twins and their integration in directed energy deposition: a systematic literature review](https://doi.org/10.1007/s00170-026-19663-5).\n- Research reportedly concentrates on Wire Arc Additive Manufacturing (WAAM) and laser DED with powder, with 316L steel and Inconel 718 among the most frequently studied materials [same source](https://doi.org/10.1007/s00170-026-19663-5).\n- ML is reported to improve monitoring, classification, prediction and optimization, with vision-based data and supervised CNN models widely adopted [same source](https://doi.org/10.1007/s00170-026-19663-5).\n- DT is framed as a cyber-physical layer translating ML predictions into real-time decisions, but most DT systems remain digital shadows or monitoring-oriented frameworks with limited bidirectional communication [same source](https://doi.org/10.1007/s00170-026-19663-5).\n- Only seven of 115 primary studies demonstrated closed-loop control on physical DED systems, and validation was mostly on single tracks or multilayer walls rather than complex parts [same source](https://doi.org/10.1007/s00170-026-19663-5).\n\n## Evidence gaps\n\n- The supplied record is a single review paper; no patents or news items are included, so no cross-source trend can be established.\n- Reported findings are the review authors' synthesis, not independently verified measured performance or commercial adoption.\n- No legal or regulatory status is evidenced.\n- The review itself indicates industrial-scale autonomous DED remains incomplete, but this is a literature-level assessment, not a demonstrated deployment outcome [same source](https://doi.org/10.1007/s00170-026-19663-5).",
+      "item_ids": "[\"f386fc4770d77d9a440c9c91\"]",
+      "generated_at": "2026-12-14 03:09:09"
+    },
+    {
+      "week_start": "2026-12-07",
+      "topic_id": "battery",
+      "week_end": "2026-12-13",
+      "synthesis_md": "No selected source records were dated to this completed week for this research track.",
+      "item_ids": "[]",
+      "generated_at": "2026-12-14 03:09:04"
+    },
+    {
+      "week_start": "2026-12-07",
+      "topic_id": "connectivity",
+      "week_end": "2026-12-13",
+      "synthesis_md": "## Key developments\n\n- **News:** Nvidia has reportedly moved co-packaged optics (CPO) from testing into commercial data center deployment, with AI cloud provider Lambda installing the architecture alongside more than 10,000 Blackwell Ultra GPUs in Quebec [Nvidia Deploys Co Packaged Optics with Lambda Across 10,000 Blackwell Ultra GPUs - Technetbook](https://news.google.com/rss/articles/CBMihwFBVV95cUxNdlUzaF9zdHczSUxwUm5JNEphZjd1eFJvUnRsUUZNU0t4NVpGT3FpREpoM3FrQ3JqUnBYd0JFQ2oyT1dVWGpjTVFlY3lGQkRKcmF5dVc5NkZySl9UN00zRDlwclF0d2x5TmJUSWdVenRmTmRxX0U3eV9NcUZzS0JDSFpKUUlyNms?oc=5).\n- The report attributes a 10% network latency reduction and 15 °C lower operating temperatures to the deployment, citing Nvidia SVP of Networking Gilad Shainer on a median switch temperature of 36 °C versus 51 °C for older pluggable modules [same source](https://news.google.com/rss/articles/CBMihwFBVV95cUxNdlUzaF9zdHczSUxwUm5JNEphZjd1eFJvUnRsUUZNU0t4NVpGT3FpREpoM3FrQ3JqUnBYd0JFQ2oyT1dVWGpjTVFlY3lGQkRKcmF5dVc5NkZySl9UN00zRDlwclF0d2x5TmJUSWdVenRmTmRxX0U3eV9NcUZzS0JDSFpKUUlyNms?oc=5).\n- Each switch reportedly offers 144 ports at 800Gb/s with 18 field-swappable external light sources, so a failed light source need not require replacing the whole optical module [same source](https://news.google.com/rss/articles/CBMihwFBVV95cUxNdlUzaF9zdHczSUxwUm5JNEphZjd1eFJvUnRsUUZNU0t4NVpGT3FpREpoM3FrQ3JqUnBYd0JFQ2oyT1dVWGpjTVFlY3lGQkRKcmF5dVc5NkZySl9UN00zRDlwclF0d2x5TmJUSWdVenRmTmRxX0U3eV9NcUZzS0JDSFpKUUlyNms?oc=5).\n- Lambda's Fiachra Groarke is said to have confirmed both optical methods ran simultaneously in one facility, with throughput and error rates holding steady as the cluster grew into a 16-rack pod [same source](https://news.google.com/rss/articles/CBMihwFBVV95cUxNdlUzaF9zdHczSUxwUm5JNEphZjd1eFJvUnRsUUZNU0t4NVpGT3FpREpoM3FrQ3JqUnBYd0JFQ2oyT1dVWGpjTVFlY3lGQkRKcmF5dVc5NkZySl9UN00zRDlwclF0d2x5TmJUSWdVenRmTmRxX0U3eV9NcUZzS0JDSFpKUUlyNms?oc=5).\n\n## Evidence gaps\n\n- Only one news record was supplied; no patents or peer-reviewed papers are available, so no trend can be established.\n- All performance figures are company/publisher statements, not independently verified measurements [same source](https://news.google.com/rss/articles/CBMihwFBVV95cUxNdlUzaF9zdHczSUxwUm5JNEphZjd1eFJvUnRsUUZNU0t4NVpGT3FpREpoM3FrQ3JqUnBYd0JFQ2oyT1dVWGpjTVFlY3lGQkRKcmF5dVc5NkZySl9UN00zRDlwclF0d2x5TmJUSWdVenRmTmRxX0U3eV9NcUZzS0JDSFpKUUlyNms?oc=5).\n- Market forecasts and supply-chain claims in the article are unverified and excluded here.",
+      "item_ids": "[\"d0e455ca53340bf625140184\"]",
+      "generated_at": "2026-12-14 03:09:04"
+    },
+    {
+      "week_start": "2026-12-07",
+      "topic_id": "joining",
+      "week_end": "2026-12-13",
+      "synthesis_md": "No selected source records were dated to this completed week for this research track.",
+      "item_ids": "[]",
+      "generated_at": "2026-12-14 03:09:04"
+    },
+    {
+      "week_start": "2026-12-07",
+      "topic_id": "lubricants",
+      "week_end": "2026-12-13",
+      "synthesis_md": "## Key developments\n\n- A review paper examines abnormal lubricant film pressure distributions in lubricated point contacts under pure sliding, using AISI 52100 ball bearing contacts as the platform. It attributes deviations from classical Hertz/EHL predictions to roughness-induced micro-contacts, inlet starvation, shear-thermal effects, and third-body debris, and links tribo-oxidation and stress concentration to localized departures from Hertzian theory. The authors state abnormal pressure profiles accelerate bearing failure, spread wear scars, and accelerate crack initiation, and recommend multiscale tribo-chemical-mechanical modeling and in-situ diagnostics. As a review, it synthesizes prior literature rather than reporting new measurements [Abnormal Lubricant Film Pressure Distribution in Sliding AISI 52100 Ball Bearings](https://doi.org/10.14445/22315381/ijett-v74i11p123).\n- A trade/engineering explainer describes dielectric grease as an insulating silicone-based gel that protects connector surfaces rather than conducting current, displacing standing water, slowing tin-plate oxidation, limiting electrolyte at dissimilar-metal junctions, and reducing fretting wear. It notes grease cannot restore corroded terminals, raise a connector's current rating, or create an IP rating, and warns over-packing can trap dirt or prevent full mating [Dielectric Grease in Connectors](https://lanxish.net/dielectric-grease-connectors/).\n\n## Evidence gaps\n\n- Evidence is limited: one review paper and one supplier explainer, neither reporting new measured performance data. No trend can be established, and no commercial adoption or legal status is evidenced. The connector piece is not peer-reviewed.",
+      "item_ids": "[\"ed25215aed2fd97e5ebcc14a\", \"03acc3c0e64b845a3ab61818\"]",
+      "generated_at": "2026-12-14 03:09:06"
+    },
+    {
+      "week_start": "2026-12-07",
+      "topic_id": "plating",
+      "week_end": "2026-12-13",
+      "synthesis_md": "## Key developments\n\n- **Precious-metal-free IC substrate plating enters mass production (news).** LG Innotek reportedly began mass production of its ECONOVA smart IC substrate, which replaces conventional gold and palladium plating with a proprietary material, and is supplying it to IDEMIA Secure Transactions, extending a relationship begun in 2018 [LG Innotek removes precious metals from IC substrate plating | IN Electronics & Design](https://www.inelectronics.co.uk/lg-innotek-removes-precious-metals-from-ic-substrate-plating/). Company-reported claims of ~50% lower carbon emissions and three times the durability are not backed by disclosed comparative testing or emissions calculations [same source](https://www.inelectronics.co.uk/lg-innotek-removes-precious-metals-from-ic-substrate-plating/).\n\n- **Dielectric grease guidance for tin-plated contacts (engineering explainer).** A supplier article states grease slows oxidation of tin-plated contacts, displaces water, limits electrolyte at dissimilar-metal junctions, and reduces fretting wear, but cannot restore corroded terminals, raise current ratings, or create an IP rating [Dielectric Grease in Connectors: What It Does and Where It Goes](https://lanxish.net/dielectric-grease-connectors/). No measured data are reported.\n\n- **Brass semi-tubular rivets in contact assembly (vendor article).** Nuote Metals reports semi-tubular rivets need ~25–30% of solid-rivet setting force and retain 80–90% of solid shear strength, with tin-plated variants used in rotary switch contacts [Why Choose Brass Semi-Tubular Rivets Over Solid or Full Tubular Designs?](https://www.nuotemetal.com/news/why-choose-brass-semi-tubular-rivets-over-solid-or-full-tubular-designs.html). These are promotional, company-supplied figures.\n\n## Evidence gaps\n\nAll three records are news/vendor material; no patents or peer-reviewed papers were supplied. No independent verification, measured performance, or legal status is available, so no trend can be established.",
+      "item_ids": "[\"c5e4eccecc0564a51cd4bd5d\", \"ed25215aed2fd97e5ebcc14a\", \"b11b45f0d6e979c590814aa5\"]",
+      "generated_at": "2026-12-14 03:08:59"
+    },
+    {
+      "week_start": "2026-12-07",
+      "topic_id": "thermal",
+      "week_end": "2026-12-13",
+      "synthesis_md": "## Key developments\n\n- **News:** Nvidia reportedly moved co-packaged optics (CPO) from testing into commercial data center deployment, with Lambda installing the architecture alongside more than 10,000 Blackwell Ultra GPUs in Quebec. The report claims a 10% network latency reduction and 15 °C lower operating temperatures, citing a median switch temperature of 36 °C versus 51 °C for older pluggable modules [Nvidia Deploys Co Packaged Optics with Lambda Across 10,000 Blackwell Ultra GPUs - Technetbook](https://news.google.com/rss/articles/CBMihwFBVV95cUxNdlUzaF9zdHczSUxwUm5JNEphZjd1eFJvUnRsUUZNU0t4NVpGT3FpREpoM3FrQ3JqUnBYd0JFQ2oyT1dVWGpjTVFlY3lGQkRKcmF5dVc5NkZySl9UN00zRDlwclF0d2x5TmJUSWdVenRmTmRxX0U3eV9NcUZzS0JDSFpKUUlyNms?oc=5).\n- The same report describes 144-port 800Gb/s switches with 18 field-swappable external light sources, and says both optical methods ran simultaneously in one facility with steady throughput and error rates at 16-rack pod scale [Nvidia Deploys Co Packaged Optics with Lambda Across 10,000 Blackwell Ultra GPUs - Technetbook](https://news.google.com/rss/articles/CBMihwFBVV95cUxNdlUzaF9zdHczSUxwUm5JNEphZjd1eFJvUnRsUUZNU0t4NVpGT3FpREpoM3FrQ3JqUnBYd0JFQ2oyT1dVWGpjTVFlY3lGQkRKcmF5dVc5NkZySl9UN00zRDlwclF0d2x5TmJUSWdVenRmTmRxX0U3eV9NcUZzS0JDSFpKUUlyNms?oc=5).\n- **News (adjacent, non-thermal):** A vendor article compares brass semi-tubular rivets with solid and full tubular designs, citing setting-force and shear-strength figures and brass conductivity of about 28% IACS [Why Choose Brass Semi-Tubular Rivets Over Solid or Full Tubular Designs? - News - Nuote Metals Technology Co.,Ltd.](https://www.nuotemetal.com/news/why-choose-brass-semi-tubular-rivets-over-solid-or-full-tubular-designs.html).\n\n## Evidence gaps\n\n- No patents or peer-reviewed papers were supplied; all evidence is news or vendor promotional content.\n- The CPO thermal and latency figures are company/publisher statements, not independently verified measurements.\n- The rivet article is manufacturer marketing with vendor-reported cases; it does not establish a thermal-management trend.\n- No trend can be established from two unrelated records.",
+      "item_ids": "[\"d0e455ca53340bf625140184\", \"b11b45f0d6e979c590814aa5\"]",
+      "generated_at": "2026-12-14 03:08:57"
+    },
     {
       "week_start": "2026-11-30",
       "topic_id": "additive",
@@ -87407,5 +87470,5 @@
     "out_of_scope": 1141,
     "stale": 23
   },
-  "built_at": "2026-12-13T03:51:56.492260+00:00"
+  "built_at": "2026-12-14T03:09:38.673399+00:00"
 }
