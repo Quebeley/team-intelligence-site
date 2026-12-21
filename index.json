@@ -143473,6 +143473,34 @@
   ],
   "runs": [
     {
+      "id": 98,
+      "started_at": "2026-12-21 12:58:21",
+      "finished_at": "2026-12-21 12:58:21",
+      "counts": {
+        "briefs_generated": 1,
+        "candidates": 33,
+        "errors": 0,
+        "included": 0,
+        "mode": "engineering_ai",
+        "review_completed": 8,
+        "search_queries_completed": 17,
+        "selected": 0,
+        "source_verified": 8,
+        "week_end": "2026-12-20",
+        "week_start": "2026-12-14"
+      },
+      "errors": [],
+      "token_usage": {
+        "engineering_ai_screening": {
+          "completion_tokens": 1691,
+          "prompt_cache_hit_tokens": 1792,
+          "prompt_cache_miss_tokens": 17615,
+          "prompt_tokens": 19407,
+          "total_tokens": 21098
+        }
+      }
+    },
+    {
       "id": 97,
       "started_at": "2026-12-20 16:45:40",
       "finished_at": "2026-12-20 16:45:40",
@@ -143919,44 +143947,6 @@
           "total_tokens": 183639
         }
       }
-    },
-    {
-      "id": 88,
-      "started_at": "2026-12-14 03:09:09",
-      "finished_at": "2026-12-14 03:09:09",
-      "counts": {
-        "briefs_generated": 8,
-        "cached": 871,
-        "candidates": 0,
-        "demoted_unverified_news": 0,
-        "errors": 0,
-        "fetched": 0,
-        "fetched_by_provider": {},
-        "included": 0,
-        "lookback_days": 14,
-        "mode": "score_pending",
-        "model_failures": 0,
-        "purged_unsuitable_sources": 0,
-        "scored": 0,
-        "unique_fetched": 0
-      },
-      "errors": [],
-      "token_usage": {
-        "research service_digest": {
-          "completion_tokens": 794,
-          "prompt_cache_hit_tokens": 0,
-          "prompt_cache_miss_tokens": 2610,
-          "prompt_tokens": 2610,
-          "total_tokens": 3404
-        },
-        "research service_topic_digest": {
-          "completion_tokens": 2973,
-          "prompt_cache_hit_tokens": 0,
-          "prompt_cache_miss_tokens": 4560,
-          "prompt_tokens": 4560,
-          "total_tokens": 7533
-        }
-      }
     }
   ],
   "weeks": [
@@ -144025,6 +144015,14 @@
     }
   ],
   "topic_weeks": [
+    {
+      "week_start": "2026-12-14",
+      "topic_id": "engineering_ai",
+      "week_end": "2026-12-20",
+      "synthesis_md": "## DFM\n\nNo qualifying records in this section for the week.\n\n## Industrial Deployment\n\nNo qualifying records in this section for the week.\n\n## TE Peers & Customers\n\nNo qualifying records in this section for the week.\n\n## Selected Papers\n\nNo qualifying records in this section for the week.",
+      "item_ids": "[]",
+      "generated_at": "2026-12-21 12:58:21"
+    },
     {
       "week_start": "2026-12-07",
       "topic_id": "additive",
@@ -144616,5 +144614,5 @@
     "out_of_scope": 1948,
     "stale": 24
   },
-  "built_at": "2026-12-21T12:56:18.621240+00:00"
+  "built_at": "2026-12-21T12:58:56.864479+00:00"
 }
