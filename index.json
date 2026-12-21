@@ -184202,6 +184202,34 @@
   ],
   "runs": [
     {
+      "id": 100,
+      "started_at": "2026-12-21 13:47:00",
+      "finished_at": "2026-12-21 13:47:00",
+      "counts": {
+        "briefs_generated": 1,
+        "candidates": 33,
+        "errors": 0,
+        "included": 0,
+        "mode": "engineering_ai",
+        "review_completed": 8,
+        "search_queries_completed": 17,
+        "selected": 0,
+        "source_verified": 8,
+        "week_end": "2026-12-20",
+        "week_start": "2026-12-14"
+      },
+      "errors": [],
+      "token_usage": {
+        "engineering_ai_screening": {
+          "completion_tokens": 1656,
+          "prompt_cache_hit_tokens": 17920,
+          "prompt_cache_miss_tokens": 1487,
+          "prompt_tokens": 19407,
+          "total_tokens": 21063
+        }
+      }
+    },
+    {
       "id": 99,
       "started_at": "2026-12-21 13:45:28",
       "finished_at": "2026-12-21 13:45:28",
@@ -184650,34 +184678,6 @@
           "total_tokens": 151526
         }
       }
-    },
-    {
-      "id": 90,
-      "started_at": "2026-12-14 14:39:40",
-      "finished_at": "2026-12-14 14:39:40",
-      "counts": {
-        "briefs_generated": 1,
-        "candidates": 39,
-        "errors": 0,
-        "included": 0,
-        "mode": "engineering_ai",
-        "review_completed": 7,
-        "search_queries_completed": 17,
-        "selected": 0,
-        "source_verified": 7,
-        "week_end": "2026-12-13",
-        "week_start": "2026-12-07"
-      },
-      "errors": [],
-      "token_usage": {
-        "engineering_ai_screening": {
-          "completion_tokens": 1574,
-          "prompt_cache_hit_tokens": 1536,
-          "prompt_cache_miss_tokens": 19964,
-          "prompt_tokens": 21500,
-          "total_tokens": 23074
-        }
-      }
     }
   ],
   "weeks": [
@@ -184783,7 +184783,7 @@
       "week_end": "2026-12-20",
       "synthesis_md": "## DFM\n\nNo qualifying records in this section for the week.\n\n## Industrial Deployment\n\nNo qualifying records in this section for the week.\n\n## TE Peers & Customers\n\nNo qualifying records in this section for the week.\n\n## Selected Papers\n\nNo qualifying records in this section for the week.",
       "item_ids": "[]",
-      "generated_at": "2026-12-21 12:58:21"
+      "generated_at": "2026-12-21 13:46:59"
     },
     {
       "week_start": "2026-12-14",
@@ -185409,5 +185409,5 @@
     "out_of_scope": 2809,
     "stale": 26
   },
-  "built_at": "2026-12-21T13:46:07.654799+00:00"
+  "built_at": "2026-12-21T13:47:40.434632+00:00"
 }
