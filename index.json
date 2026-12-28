@@ -565,6 +565,77 @@
   ],
   "records": [
     {
+      "id": "f0450091e786ac52c358ccc2",
+      "title": "Dynamic Defect Detection during PCB Manufacturing Using Pattern Recognition",
+      "url": "https://ieeexplore.ieee.org/document/11847994",
+      "source_name": "ieeexplore.ieee.org",
+      "source_type": "engineering_ai",
+      "document_type": "paper",
+      "publication_number": null,
+      "assignees": [],
+      "authors": [],
+      "published_date": "2026-12-25",
+      "fetched_date": "2026-12-28",
+      "priority_date": null,
+      "filing_date": null,
+      "content_kind": "full_text",
+      "abstract": null,
+      "summary": "The paper presents an inline vision system using classical computer vision and geometric pattern recognition to detect hole misregistration defects in FR-4 PCB milling, with a deterministic classifier encoding IPC-A-600 Class 2 acceptance criteria. Validation on 1,200 hole evaluations across two test boards and three illumination levels reports per-class F1 up to 91.3% for Conforming and 84.8% for Non-Conforming, with FAR 10.5% and FRR 6.3% under a binary accept/reject view.",
+      "why_it_matters": null,
+      "relevance_score": 88.0,
+      "quality_score": 72.0,
+      "score_details": {
+        "engineering_value": 74,
+        "verified": true,
+        "evidence": [
+          "automated inline visual inspection system for detecting annular ring loss and breakout in bare PCBs"
+        ],
+        "priority": 78.9
+      },
+      "score_reason": "Source verifies a concrete PCB inspection task, classical pattern-recognition role, and validation on 1,200 hole evaluations across two test boards and three illumination levels; stage is correctly described as benchmark rather than production.",
+      "status": "included",
+      "claims": [],
+      "body_text": null,
+      "evidence_meta": {
+        "status": "editorial_note",
+        "source_url": "https://ieeexplore.ieee.org/document/11847994"
+      },
+      "summary_details": {
+        "limitations": [
+          "Validation is limited to two dedicated test boards and a single camera pose, with Marginal-class F1 of only 69.5% and no reported comparison against an existing inspection baseline."
+        ]
+      },
+      "first_seen": "2026-12-28 16:16:16",
+      "topics": [
+        "engineering_ai"
+      ],
+      "original_evidence": null,
+      "source_aliases": [
+        {
+          "canonical_id": "f0450091e786ac52c358ccc2",
+          "id": "f0450091e786ac52c358ccc2",
+          "title": "Dynamic Defect Detection during PCB Manufacturing Using Pattern Recognition",
+          "url": "https://ieeexplore.ieee.org/document/11847994",
+          "source_name": "ieeexplore.ieee.org"
+        }
+      ],
+      "previous_assessment": null,
+      "engineering_ai": {
+        "tags": [
+          "deployment",
+          "paper"
+        ],
+        "stage": "benchmark",
+        "summary": "The paper presents an inline vision system using classical computer vision and geometric pattern recognition to detect hole misregistration defects in FR-4 PCB milling, with a deterministic classifier encoding IPC-A-600 Class 2 acceptance criteria. Validation on 1,200 hole evaluations across two test boards and three illumination levels reports per-class F1 up to 91.3% for Conforming and 84.8% for Non-Conforming, with FAR 10.5% and FRR 6.3% under a binary accept/reject view.",
+        "limitation": "Validation is limited to two dedicated test boards and a single camera pose, with Marginal-class F1 of only 69.5% and no reported comparison against an existing inspection baseline.",
+        "title": "Dynamic Defect Detection during PCB Manufacturing Using Pattern Recognition",
+        "source_url": "https://ieeexplore.ieee.org/document/11847994",
+        "release_date": "2026-12-25",
+        "priority": 78.9,
+        "editorial": false
+      }
+    },
+    {
       "id": "ed7c97568ec5f0af1f154c81",
       "title": "Dual-path heat transfer analysis of thermal runaway propagation in lithium-ion battery modules with busbar thermal bridges and insulation spacers",
       "url": "https://doi.org/10.1016/j.apenergy.2026.129631",
@@ -211084,6 +211155,48 @@
   ],
   "runs": [
     {
+      "id": 108,
+      "started_at": "2026-12-28 16:16:18",
+      "finished_at": "2026-12-28 16:16:18",
+      "counts": {
+        "briefs_generated": 1,
+        "candidates": 28,
+        "errors": 0,
+        "included": 1,
+        "mode": "engineering_ai",
+        "review_completed": 4,
+        "search_queries_completed": 17,
+        "selected": 1,
+        "source_verified": 4,
+        "week_end": "2026-12-27",
+        "week_start": "2026-12-21"
+      },
+      "errors": [],
+      "token_usage": {
+        "engineering_ai_screening": {
+          "completion_tokens": 1002,
+          "prompt_cache_hit_tokens": 768,
+          "prompt_cache_miss_tokens": 11265,
+          "prompt_tokens": 12033,
+          "total_tokens": 13035
+        },
+        "engineering_ai_verification": {
+          "completion_tokens": 78,
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 1067,
+          "prompt_tokens": 1067,
+          "total_tokens": 1145
+        },
+        "engineering_ai_weekly": {
+          "completion_tokens": 416,
+          "prompt_cache_hit_tokens": 128,
+          "prompt_cache_miss_tokens": 456,
+          "prompt_tokens": 584,
+          "total_tokens": 1000
+        }
+      }
+    },
+    {
       "id": 107,
       "started_at": "2026-12-27 17:45:36",
       "finished_at": "2026-12-27 17:45:36",
@@ -211523,34 +211636,6 @@
           "total_tokens": 274012
         }
       }
-    },
-    {
-      "id": 98,
-      "started_at": "2026-12-21 12:58:21",
-      "finished_at": "2026-12-21 12:58:21",
-      "counts": {
-        "briefs_generated": 1,
-        "candidates": 33,
-        "errors": 0,
-        "included": 0,
-        "mode": "engineering_ai",
-        "review_completed": 8,
-        "search_queries_completed": 17,
-        "selected": 0,
-        "source_verified": 8,
-        "week_end": "2026-12-20",
-        "week_start": "2026-12-14"
-      },
-      "errors": [],
-      "token_usage": {
-        "engineering_ai_screening": {
-          "completion_tokens": 1691,
-          "prompt_cache_hit_tokens": 1792,
-          "prompt_cache_miss_tokens": 17615,
-          "prompt_tokens": 19407,
-          "total_tokens": 21098
-        }
-      }
     }
   ],
   "weeks": [
@@ -211626,6 +211711,14 @@
     }
   ],
   "topic_weeks": [
+    {
+      "week_start": "2026-12-21",
+      "topic_id": "engineering_ai",
+      "week_end": "2026-12-27",
+      "synthesis_md": "## This week in brief\n\nThe strongest Engineering AI signal here is a benchmark-stage, not production, result: an inline vision system for PCB hole-misregistration detection using classical computer vision and geometric pattern recognition, with a deterministic classifier encoding IPC-A-600 Class 2 criteria ([IEEE Xplore](https://ieeexplore.ieee.org/document/11847994)). The authors report validation on 1,200 hole evaluations across two test boards and three illumination levels, with per-class F1 up to 91.3% for Conforming and 84.8% for Non-Conforming, plus FAR 10.5% and FRR 6.3% under a binary accept/reject view ([IEEE Xplore](https://ieeexplore.ieee.org/document/11847994)). This is a data benchmark rather than a demo, plan, pilot, or production deployment, and the evidence is limited to two dedicated test boards and a single camera pose, with Marginal-class F1 of only 69.5% and no reported comparison against an existing inspection baseline ([IEEE Xplore](https://ieeexplore.ieee.org/document/11847994)).\n\n## DFM\n\nNo qualifying records in this section for the week.\n\n## Industrial Deployment\n\nNo qualifying records in this section for the week.\n\n## TE Peers & Customers\n\nNo qualifying records in this section for the week.\n\n## Selected Papers\n\n- [Dynamic Defect Detection during PCB Manufacturing Using Pattern Recognition](https://ieeexplore.ieee.org/document/11847994) — Benchmark. The paper presents an inline vision system using classical computer vision and geometric pattern recognition to detect hole misregistration defects in FR-4 PCB milling, with a deterministic classifier encoding IPC-A-600 Class 2 acceptance criteria. Validation on 1,200 hole evaluations across two test boards and three illumination levels reports per-class F1 up to 91.3% for Conforming and 84.8% for Non-Conforming, with FAR 10.5% and FRR 6.3% under a binary accept/reject view. **Evidence limit:** Validation is limited to two dedicated test boards and a single camera pose, with Marginal-class F1 of only 69.5% and no reported comparison against an existing inspection baseline.",
+      "item_ids": "[\"f0450091e786ac52c358ccc2\"]",
+      "generated_at": "2026-12-28 16:16:18"
+    },
     {
       "week_start": "2026-12-14",
       "topic_id": "additive",
@@ -212277,9 +212370,9 @@
   "stats": {
     "dropped_lowscore": 722,
     "dropped_no_evidence": 54,
-    "included": 1189,
+    "included": 1190,
     "out_of_scope": 2809,
     "stale": 26
   },
-  "built_at": "2026-12-27T17:46:18.028805+00:00"
+  "built_at": "2026-12-28T16:16:58.912786+00:00"
 }
